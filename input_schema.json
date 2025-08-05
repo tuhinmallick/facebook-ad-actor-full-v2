@@ -1,0 +1,22 @@
+{
+  "title": "Facebook Ads Scraper",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchKeyword": {
+      "type": "string",
+      "title": "Search Keyword",
+      "description": "Search term like 'pre workout' or 'fitness clothing'",
+      "default": "pre workout",
+      "editor": "textfield"
+    },
+    "maxScrolls": {
+      "type": "integer",
+      "title": "Max Scrolls",
+      "description": "How many times to scroll the page to load more ads",
+      "default": 10,
+      "editor": "number"
+    }
+  },
+  "required": ["searchKeyword"]
+}

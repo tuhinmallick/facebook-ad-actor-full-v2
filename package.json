@@ -1,0 +1,15 @@
+{
+    "name": "facebook-ads-library-scraper",
+    "version": "0.1.0",
+    "description": "Scraper for underperforming Instagram ads from Facebook Ads Library",
+    "main": "src/main.js",
+    "scripts": {
+        "start": "node src/main.js"
+    },
+    "author": "Your Name",
+    "license": "ISC",
+    "dependencies": {
+        "apify": "^3.0.0",
+        "puppeteer": "^22.8.2"
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "actorSpecification": 1,
+    "name": "facebook-ads-library-scraper",
+    "title": "Facebook Ads Library Scraper",
+    "version": "0.1",
+    "buildTag": "latest",
+    "env": null,
+    "entryPoint": "src/main.js"
+}
